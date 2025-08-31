@@ -84,16 +84,16 @@ const Header = () => {
               Le Projet
             </button>
             <button 
-              onClick={() => scrollToSection('apartments')}
+              onClick={() => scrollToSection('virtual-tour')}
               className="block w-full text-left px-3 py-2 text-slate-700 hover:text-amber-600"
             >
-              Appartements
+              Visite 360°
             </button>
             <button 
-              onClick={() => scrollToSection('gallery')}
+              onClick={() => scrollToSection('payment')}
               className="block w-full text-left px-3 py-2 text-slate-700 hover:text-amber-600"
             >
-              Galerie
+              Paiement
             </button>
             <button 
               onClick={() => scrollToSection('contact')}

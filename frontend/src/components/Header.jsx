@@ -58,7 +58,7 @@ const Header = () => {
           <div className="hidden lg:flex items-center space-x-4">
             <div className="flex items-center space-x-2 text-slate-600">
               <Phone className="h-4 w-4" />
-              <span className="text-sm">+221 77 637 54 45</span>
+              <span className="text-sm">+33 6 65 22 94 51</span>
             </div>
             <Button 
               onClick={() => scrollToSection('contact')}

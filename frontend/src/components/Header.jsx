@@ -27,12 +27,18 @@ const Header = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-8">
+          <nav className="hidden md:flex items-center space-x-6">
             <button 
               onClick={() => scrollToSection('project')}
               className="text-slate-700 hover:text-amber-600 transition-colors duration-300"
             >
               Le Projet
+            </button>
+            <button 
+              onClick={() => scrollToSection('floor-plan')}
+              className="text-slate-700 hover:text-amber-600 transition-colors duration-300"
+            >
+              Plans
             </button>
             <button 
               onClick={() => scrollToSection('virtual-tour')}

@@ -16,6 +16,11 @@ const Header = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex items-center">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_perfect-match-17/artifacts/y8zcv9ti_Logo.png"
+              alt="Logo"
+              className="h-10 w-auto mr-3"
+            />
             <div className="text-2xl font-bold text-slate-800">
               RÉSIDENCE <span className="text-amber-600">NATOMA</span>
             </div>

@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Header from "./components/Header";
 import HeroSection from "./components/HeroSection";
 import ProjectSection from "./components/ProjectSection";
+import FloorPlanSection from "./components/FloorPlanSection";
 import VirtualTourSection from "./components/VirtualTourSection";
 import PaymentSection from "./components/PaymentSection";
 import ContactSection from "./components/ContactSection";
@@ -16,6 +17,7 @@ const LandingPage = () => {
       <Header />
       <HeroSection />
       <ProjectSection />
+      <FloorPlanSection />
       <VirtualTourSection />
       <PaymentSection />
       <ContactSection />

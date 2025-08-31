@@ -51,7 +51,7 @@ Téléphone: ${formData.phone || '[À renseigner]'}
 Email: ${formData.email || '[À renseigner]'}
 
 Je suis intéressé par un appartement F5 de 250m².`);
-    window.open(`https://wa.me/221776375445?text=${message}`, '_blank');
+    window.open(`https://wa.me/33665229451?text=${message}`, '_blank');
   };
 
   return (

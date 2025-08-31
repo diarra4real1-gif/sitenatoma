@@ -194,8 +194,8 @@ Je suis intéressé par un appartement F5 de 250m².`);
                 <div className="flex items-center space-x-3">
                   <Phone className="h-5 w-5 text-amber-400" />
                   <div>
-                    <a href="tel:+221776375445" className="text-white hover:text-amber-400 transition-colors block">
-                      +221 77 637 54 45
+                    <a href="tel:+33665229451" className="text-white hover:text-amber-400 transition-colors block">
+                      +33 6 65 22 94 51
                     </a>
                     <a href="tel:+221338677389" className="text-slate-300 hover:text-amber-400 transition-colors block text-sm">
                       +221 33 867 73 89

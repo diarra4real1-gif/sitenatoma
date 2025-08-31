@@ -95,6 +95,12 @@ const Header = () => {
               Le Projet
             </button>
             <button 
+              onClick={() => scrollToSection('floor-plan')}
+              className="block w-full text-left px-3 py-2 text-slate-700 hover:text-amber-600"
+            >
+              Plans
+            </button>
+            <button 
               onClick={() => scrollToSection('virtual-tour')}
               className="block w-full text-left px-3 py-2 text-slate-700 hover:text-amber-600"
             >

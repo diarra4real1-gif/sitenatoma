@@ -291,17 +291,10 @@ metadata:
   test_sequence: 1
 
 test_plan:
-  current_focus:
-    - "Boutons WhatsApp fonctionnels"
-    - "Visite virtuelle 360°"
-    - "Navigation sticky avec smooth scroll"
-    - "Formulaire de contact avec validation"
-    - "Responsive design mobile/desktop"
-    - "Hero section avec image de fond et CTA"
-    - "Galerie avec images des assets"
+  current_focus: []
   stuck_tasks: []
-  test_all: true
-  test_priority: "high_first"
+  test_all: false
+  test_priority: "completed"
 
 agent_communication:
   - agent: "testing"

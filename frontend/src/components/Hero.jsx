@@ -14,7 +14,7 @@ const Hero = () => {
 
   const openWhatsApp = () => {
     const message = encodeURIComponent('Bonjour, je suis intéressé par la Résidence NATOMA aux Almadies. Pouvez-vous me donner plus d\'informations ?');
-    window.open(`https://wa.me/221776375445?text=${message}`, '_blank');
+    window.open(`https://wa.me/33665229451?text=${message}`, '_blank');
   };
 
   return (

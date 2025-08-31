@@ -14,7 +14,7 @@ export const projectInfo = {
 export const contactInfo = {
   phones: ["+221 77 637 54 45", "+221 33 867 73 89"],
   whatsapp: "+221 77 637 54 45",
-  email: "contact@sogi-suarl.com",
+  email: "gestion@sogi.sn",
   company: "SOGI SUARL",
   addresses: {
     dakar: "Almadies, Dakar, Sénégal",

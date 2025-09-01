@@ -22,10 +22,17 @@ const HeroSection = () => {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="max-w-4xl mx-auto">
           {/* Location Badge */}
-          <Badge className="mb-6 bg-white/20 text-white border-white/30 px-6 py-3 text-lg backdrop-blur-sm">
-            <MapPin className="h-5 w-5 mr-2" />
-            Almadies, Dakar - Front de mer
-          </Badge>
+          <a
+            href="https://maps.app.goo.gl/8kZBFpFN3fg52wSE8"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block mb-6 hover:scale-105 transition-transform duration-300"
+          >
+            <Badge className="bg-white/20 text-white border-white/30 px-6 py-3 text-lg backdrop-blur-sm hover:bg-white/30 transition-all duration-300">
+              <MapPin className="h-5 w-5 mr-2" />
+              📍 Almadies, Dakar - Front de mer
+            </Badge>
+          </a>
 
           {/* Main Title */}
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">

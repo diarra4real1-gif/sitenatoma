@@ -61,12 +61,25 @@ const ProjectSection = () => {
               <span className="text-amber-600">Haut Standing</span>
             </h2>
 
-            <div className="prose prose-lg text-slate-600 mb-10">
+            <div className="prose prose-lg text-slate-600 mb-6">
               <p>
                 Un immeuble R+8 d'exception situé aux Almadies, le quartier le plus 
                 prestigieux de Dakar. Profitez d'une localisation unique en front de mer 
                 avec tous les services de proximité.
               </p>
+            </div>
+
+            {/* Location Link */}
+            <div className="mb-10">
+              <a
+                href="https://maps.app.goo.gl/8kZBFpFN3fg52wSE8"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 px-4 py-3 rounded-lg border border-blue-200 hover:bg-blue-100 hover:border-blue-300 transition-all duration-300 font-medium"
+              >
+                <MapPin className="h-5 w-5" />
+                📍 Voir la localisation exacte sur Google Maps
+              </a>
             </div>
 
             {/* Features Checklist */}

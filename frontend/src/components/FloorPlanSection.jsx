@@ -112,6 +112,7 @@ const FloorPlanSection = () => {
                       variant="outline" 
                       size="sm"
                       className="border-amber-600 text-amber-600 hover:bg-amber-600 hover:text-white"
+                      onClick={() => window.open('https://customer-assets.emergentagent.com/job_perfect-match-17/artifacts/sn1h0rhm_APPART%20F5.jpg', '_blank')}
                     >
                       <Download className="h-4 w-4 mr-2" />
                       Télécharger

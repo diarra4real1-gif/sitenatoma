@@ -216,8 +216,16 @@ Je suis intéressé par un appartement F5 de 250m².`);
                 <div className="flex items-start space-x-3">
                   <MapPin className="h-5 w-5 text-amber-400 mt-0.5" />
                   <div className="text-slate-300">
-                    <div>Almadies, Dakar</div>
-                    <div>Sénégal</div>
+                    <a 
+                      href="https://maps.app.goo.gl/8kZBFpFN3fg52wSE8" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="hover:text-amber-400 transition-colors"
+                    >
+                      <div>Almadies, Dakar</div>
+                      <div>Sénégal</div>
+                      <div className="text-xs text-amber-400 mt-1">📍 Voir sur Google Maps</div>
+                    </a>
                   </div>
                 </div>
               </CardContent>

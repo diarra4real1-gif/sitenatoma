@@ -8,7 +8,8 @@ import {
   Eye, 
   Car, 
   Building, 
-  Sparkles 
+  Sparkles,
+  MapPin 
 } from 'lucide-react';
 
 const ProjectSection = () => {

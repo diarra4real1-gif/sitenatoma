@@ -161,10 +161,6 @@ const PaymentSection = () => {
                 <div className="space-y-3">
                   <div className="flex items-center space-x-2">
                     <CheckCircle className="h-5 w-5 text-emerald-500" />
-                    <span className="text-slate-700">TVA réduite sur construction neuve</span>
-                  </div>
-                  <div className="flex items-center space-x-2">
-                    <CheckCircle className="h-5 w-5 text-emerald-500" />
                     <span className="text-slate-700">Choix des finitions et personnalisation</span>
                   </div>
                   <div className="flex items-center space-x-2">
